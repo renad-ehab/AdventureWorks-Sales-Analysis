@@ -45,7 +45,7 @@ Based on the data in the model (orders from May 2022 to June 2025):
 - Slicers: Year, Shipping Method
 
 ### 3. Customer: Customer Analysis
-![Customer Dashboard](Screenshots/Customer.png)
+![Customer Dashboard](DashBoard_screenshots/Customer.png)
 
 - Repeat Customers and Repeat Purchase Rate
 - Sales per Customer
@@ -54,7 +54,7 @@ Based on the data in the model (orders from May 2022 to June 2025):
 - Cross-filtering by selecting any visual
 
 ### 4. Product: Product Analysis
-![Product Dashboard](Screenshots/Product.png)
+![Product Dashboard](DashBoard_screenshots/Product.png)
 
 - Total Products, Units Sold, number of Categories and Subcategories
 - Sales by product color
