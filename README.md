@@ -27,7 +27,7 @@ Based on the data in the model (orders from May 2022 to June 2025):
 ## Dashboard Pages
 
 ### 1. Home: Business Performance Overview
-![Home Dashboard](Screenshots/Home.png)
+![Home Dashboard](DashBoard_screenshots/Home.png)
 
 - KPI cards: Total Sales, Total Orders, Total Customers, Average Order Value
 - Monthly sales trend
@@ -36,7 +36,7 @@ Based on the data in the model (orders from May 2022 to June 2025):
 - Slicers: Year, Territory
 
 ### 2. Sales: Sales Analysis
-![Sales Dashboard](Screenshots/Sales.png)
+![Sales Dashboard](DashBoard_screenshots/Sales.png)
 
 - Sales Growth % (year over year)
 - Total Due, Tax, Freight, and Line Total KPIs
