@@ -27,7 +27,7 @@ Based on the data in the model (orders from May 2022 to June 2025):
 ## Dashboard Pages
 
 ### 1. Home: Business Performance Overview
-![Home Dashboard](Screenshots/home.png)
+![Home Dashboard](Screenshots/Home.png)
 
 - KPI cards: Total Sales, Total Orders, Total Customers, Average Order Value
 - Monthly sales trend
@@ -36,7 +36,7 @@ Based on the data in the model (orders from May 2022 to June 2025):
 - Slicers: Year, Territory
 
 ### 2. Sales: Sales Analysis
-![Sales Dashboard](Screenshots/sales.png)
+![Sales Dashboard](Screenshots/Sales.png)
 
 - Sales Growth % (year over year)
 - Total Due, Tax, Freight, and Line Total KPIs
@@ -45,7 +45,7 @@ Based on the data in the model (orders from May 2022 to June 2025):
 - Slicers: Year, Shipping Method
 
 ### 3. Customer: Customer Analysis
-![Customer Dashboard](Screenshots/customer.png)
+![Customer Dashboard](Screenshots/Customer.png)
 
 - Repeat Customers and Repeat Purchase Rate
 - Sales per Customer
@@ -54,7 +54,7 @@ Based on the data in the model (orders from May 2022 to June 2025):
 - Cross-filtering by selecting any visual
 
 ### 4. Product: Product Analysis
-![Product Dashboard](Screenshots/product.png)
+![Product Dashboard](Screenshots/Product.png)
 
 - Total Products, Units Sold, number of Categories and Subcategories
 - Sales by product color
